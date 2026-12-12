@@ -4,7 +4,7 @@
 
 ### A collaborative Wordle game played through Issue Comments!
 
-**Day #250** · 2026-12-11
+**Day #251** · 2026-12-12
 
 ---
 
